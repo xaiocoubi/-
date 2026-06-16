@@ -1,0 +1,7 @@
+com\test\user\testcase\RegisterTest.class
+com\test\user\testcase\UserInfoTest.class
+com\test\user\utils\JdbcUtil.class
+com\test\user\testcase\LoginTest.class
+com\test\user\base\BaseTest.class
+com\test\user\utils\RandomDataUtil.class
+com\test\user\testcase\PasswordTest.class

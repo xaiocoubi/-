@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="12" passed="12" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-13T15:18:52 GMT+08:00" name="用户注册登录模块接口自动化测试" finished-at="2026-06-13T15:18:55 GMT+08:00" duration-ms="3338">
+    <groups>
+    </groups>
+    <test started-at="2026-06-13T15:18:52 GMT+08:00" name="核心接口回归测试" finished-at="2026-06-13T15:18:55 GMT+08:00" duration-ms="3338">
+      <class name="com.test.user.testcase.UserInfoTest">
+        <test-method signature="testGetUserInfoSuccess()[pri:1, instance:com.test.user.testcase.UserInfoTest@ae372b9]" started-at="2026-06-13T15:18:55 GMT+08:00" name="testGetUserInfoSuccess" description="携带有效 token 查询用户信息成功" finished-at="2026-06-13T15:18:55 GMT+08:00" duration-ms="69" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserInfoSuccess -->
+        <test-method signature="testGetUserInfoMissingToken()[pri:2, instance:com.test.user.testcase.UserInfoTest@ae372b9]" started-at="2026-06-13T15:18:55 GMT+08:00" name="testGetUserInfoMissingToken" description="缺少 token 查询用户信息失败" finished-at="2026-06-13T15:18:55 GMT+08:00" duration-ms="28" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserInfoMissingToken -->
+        <test-method signature="testGetUserInfoInvalidToken()[pri:3, instance:com.test.user.testcase.UserInfoTest@ae372b9]" started-at="2026-06-13T15:18:55 GMT+08:00" name="testGetUserInfoInvalidToken" description="无效 token 查询用户信息失败" finished-at="2026-06-13T15:18:55 GMT+08:00" duration-ms="27" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserInfoInvalidToken -->
+      </class> <!-- com.test.user.testcase.UserInfoTest -->
+      <class name="com.test.user.testcase.PasswordTest">
+        <test-method signature="testUpdatePasswordAndLoginAgain()[pri:1, instance:com.test.user.testcase.PasswordTest@1f38957]" started-at="2026-06-13T15:18:55 GMT+08:00" name="testUpdatePasswordAndLoginAgain" description="修改密码成功后旧密码失效，新密码生效" finished-at="2026-06-13T15:18:55 GMT+08:00" duration-ms="100" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdatePasswordAndLoginAgain -->
+      </class> <!-- com.test.user.testcase.PasswordTest -->
+      <class name="com.test.user.testcase.LoginTest">
+        <test-method signature="testLoginSuccess()[pri:1, instance:com.test.user.testcase.LoginTest@746cd757]" started-at="2026-06-13T15:18:55 GMT+08:00" name="testLoginSuccess" description="登录成功并获取 token" finished-at="2026-06-13T15:18:55 GMT+08:00" duration-ms="33" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginSuccess -->
+        <test-method signature="testLoginWrongPassword()[pri:2, instance:com.test.user.testcase.LoginTest@746cd757]" started-at="2026-06-13T15:18:55 GMT+08:00" name="testLoginWrongPassword" description="密码错误登录失败" finished-at="2026-06-13T15:18:55 GMT+08:00" duration-ms="31" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWrongPassword -->
+        <test-method signature="testLoginUserNotExist()[pri:3, instance:com.test.user.testcase.LoginTest@746cd757]" started-at="2026-06-13T15:18:55 GMT+08:00" name="testLoginUserNotExist" description="用户不存在登录失败" finished-at="2026-06-13T15:18:55 GMT+08:00" duration-ms="32" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginUserNotExist -->
+      </class> <!-- com.test.user.testcase.LoginTest -->
+      <class name="com.test.user.testcase.RegisterTest">
+        <test-method is-config="true" signature="initSuite()[pri:0, instance:com.test.user.testcase.RegisterTest@27c04377]" started-at="2026-06-13T15:18:51 GMT+08:00" name="initSuite" finished-at="2026-06-13T15:18:52 GMT+08:00" duration-ms="719" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initSuite -->
+        <test-method signature="testRegisterSuccess()[pri:1, instance:com.test.user.testcase.RegisterTest@27c04377]" started-at="2026-06-13T15:18:52 GMT+08:00" name="testRegisterSuccess" description="注册成功" finished-at="2026-06-13T15:18:54 GMT+08:00" duration-ms="2706" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRegisterSuccess -->
+        <test-method signature="testRegisterDuplicateUsername()[pri:2, instance:com.test.user.testcase.RegisterTest@27c04377]" started-at="2026-06-13T15:18:54 GMT+08:00" name="testRegisterDuplicateUsername" description="用户名重复注册" finished-at="2026-06-13T15:18:54 GMT+08:00" duration-ms="49" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRegisterDuplicateUsername -->
+        <test-method signature="testRegisterUsernameEmpty()[pri:3, instance:com.test.user.testcase.RegisterTest@27c04377]" started-at="2026-06-13T15:18:54 GMT+08:00" name="testRegisterUsernameEmpty" description="用户名为空" finished-at="2026-06-13T15:18:55 GMT+08:00" duration-ms="35" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRegisterUsernameEmpty -->
+        <test-method signature="testRegisterPasswordEmpty()[pri:4, instance:com.test.user.testcase.RegisterTest@27c04377]" started-at="2026-06-13T15:18:55 GMT+08:00" name="testRegisterPasswordEmpty" description="密码为空" finished-at="2026-06-13T15:18:55 GMT+08:00" duration-ms="35" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRegisterPasswordEmpty -->
+        <test-method signature="testRegisterInvalidPhone()[pri:5, instance:com.test.user.testcase.RegisterTest@27c04377]" started-at="2026-06-13T15:18:55 GMT+08:00" name="testRegisterInvalidPhone" description="手机号格式错误" finished-at="2026-06-13T15:18:55 GMT+08:00" duration-ms="31" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRegisterInvalidPhone -->
+        <test-method is-config="true" signature="cleanTestData()[pri:0, instance:com.test.user.testcase.RegisterTest@27c04377]" started-at="2026-06-13T15:18:55 GMT+08:00" name="cleanTestData" finished-at="2026-06-13T15:18:55 GMT+08:00" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanTestData -->
+      </class> <!-- com.test.user.testcase.RegisterTest -->
+    </test> <!-- 核心接口回归测试 -->
+  </suite> <!-- 用户注册登录模块接口自动化测试 -->
+</testng-results>
